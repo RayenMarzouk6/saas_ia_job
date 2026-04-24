@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KarierAI Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ai-glow-focus:focus-within {
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.15);
+            border-color: #6750a4;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#cfbcff",
+                        "on-primary-fixed-variant": "#4f378a",
+                        "on-background": "#1d1b20",
+                        "on-primary-container": "#e0d2ff",
+                        "secondary-fixed-dim": "#cdc0e9",
+                        "tertiary": "#765b00",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-container": "#f2ecf4",
+                        "surface-dim": "#ded8e0",
+                        "tertiary-container": "#c9a74d",
+                        "tertiary-fixed-dim": "#e7c365",
+                        "primary-container": "#6750a4",
+                        "on-surface-variant": "#494551",
+                        "surface-tint": "#6750a4",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#cbc4d2",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#322f35",
+                        "inverse-on-surface": "#f5eff7",
+                        "on-surface": "#1d1b20",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#22005d",
+                        "inverse-primary": "#cfbcff",
+                        "on-secondary-fixed-variant": "#4b4263",
+                        "on-tertiary-container": "#503d00",
+                        "surface": "#fdf7ff",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-bright": "#fdf7ff",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "tertiary-fixed": "#ffdf93",
+                        "surface-container-high": "#ece6ee",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e6e0e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#645a7d",
+                        "secondary": "#63597c",
+                        "primary": "#4f378a",
+                        "surface-container-highest": "#e6e0e9",
+                        "on-secondary-fixed": "#1f1635",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f8f2fa",
+                        "secondary-container": "#e1d4fd",
+                        "outline": "#7a7582",
+                        "background": "#fdf7ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "sm": "8px",
+                        "xxl": "48px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "xxxl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-800/50 shadow-[0_1px_2px_rgba(0,0,0,0.05)]">
+<div class="flex items-center justify-between px-8 h-16 w-full">
+<div class="flex items-center gap-xl">
+<span class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent" style="">KarierAI</span>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-indigo-600 dark:text-indigo-400 border-b-2 border-indigo-600 h-16 flex items-center" href="#" style="">Dashboard</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200 h-16 flex items-center px-2" href="#" style="">Roadmap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200 h-16 flex items-center px-2" href="#" style="">Skill Gap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200 h-16 flex items-center px-2" href="#" style="">Mentors</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-2 rounded-full hover:bg-slate-50 transition-all text-outline active:scale-95" style="">
+<span class="material-symbols-outlined" data-icon="notifications" style="">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-50 transition-all text-outline active:scale-95" style="">
+<span class="material-symbols-outlined" data-icon="settings" style="">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-outline-variant">
+<img alt="Ahmed - Cloud &amp; DevOps Specialist" data-alt="professional portrait of a smiling middle-eastern man in corporate attire with a clean blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6iTRjuTNBd64LxN3EeMHIBThMxou5Z6ujwnaG2s5SzGjB1NRUzlXFEqBCuKm6ElPc7FlbvyuVL0MNPL3ivmnPjMC5zah9QtooiCBop67TT4NOYMNng1u0seUClMVMSPzSsJwPzt2CHqE0sMc45-yG-Rpb0-tcCdzzCi0AFtNzC0y6dzAWKztTsQLllURiq0HlVCvJ-mLkTkH5IkJGZI0gixQNXsi4NxBnJuk3sD6WvJqI99vA2H6XosUfsPxAjFz0qTjeqm90IDKM" class="" style="">
+</div>
+</div>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="h-screen w-64 border-r border-slate-200 dark:border-slate-800 fixed left-0 top-0 pt-20 bg-slate-50 dark:bg-slate-900/50 flex flex-col py-4 gap-2 hidden lg:flex">
+<div class="px-6 mb-8">
+<h2 class="font-h2 text-h3 text-on-background" style="">Ahmed</h2>
+<p class="text-label-caps text-outline" style="">Cloud &amp; DevOps</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-violet-600 dark:text-violet-300 shadow-sm rounded-lg mx-2 my-1 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold" href="#" style="">
+<span class="material-symbols-outlined" data-icon="dashboard" style="">dashboard</span>
+<span class="" style="">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 mx-2 my-1 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:bg-slate-100 transition-colors group" href="#" style="">
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-200" data-icon="route" style="">route</span>
+<span class="" style="">Career Path</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 mx-2 my-1 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:bg-slate-100 transition-colors group" href="#" style="">
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-200" data-icon="psychology" style="">psychology</span>
+<span class="" style="">Skill Lab</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 mx-2 my-1 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:bg-slate-100 transition-colors group" href="#" style="">
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-200" data-icon="auto_awesome" style="">auto_awesome</span>
+<span class="" style="">AI Insights</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 mx-2 my-1 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:bg-slate-100 transition-colors group" href="#" style="">
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-200" data-icon="work_outline" style="">work_outline</span>
+<span class="" style="">Job Matching</span>
+</a>
+</nav>
+<div class="px-4 mt-auto space-y-4">
+<div class="bg-gradient-to-br from-violet-600 to-blue-500 p-4 rounded-xl text-white shadow-lg shadow-violet-200/50">
+<p class="text-body-md font-semibold mb-2" style="">Upgrade to Pro</p>
+<p class="text-[11px] opacity-90 mb-3" style="">Unlock advanced AI analysis and mentor matching.</p>
+<button class="w-full py-2 bg-white text-violet-600 rounded-lg text-[12px] font-bold active:scale-95 transition-transform" style="">Get Started</button>
+</div>
+<div class="pt-4 border-t border-slate-200">
+<a class="flex items-center gap-3 px-2 py-2 text-slate-500 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:text-violet-600 transition-colors" href="#" style="">
+<span class="material-symbols-outlined" data-icon="help_outline" style="">help_outline</span>
+<span class="" style="">Help Center</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-2 text-slate-500 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold hover:text-error transition-colors" href="#" style="">
+<span class="material-symbols-outlined" data-icon="logout" style="">logout</span>
+<span class="" style="">Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:ml-64 pt-24 px-8 pb-12 min-h-screen">
+<div class="max-w-5xl mx-auto">
+<!-- Hero Header -->
+<header class="mb-xxl">
+<h1 class="font-h1 text-h1 text-on-background mb-sm" style="">Welcome back, Ali</h1>
+<div class="flex items-center gap-sm">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-label-caps" style="">Cloud &amp; DevOps Specialist</span>
+<span class="text-outline" style="">•</span>
+<span class="text-body-md text-outline" style="">Level 4 Explorer</span>
+</div>
+</header>
+<!-- AI Input Section -->
+<section class="mb-xxl">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-violet-600 to-blue-500 rounded-2xl blur opacity-10 group-focus-within:opacity-20 transition duration-500"></div>
+<div class="relative ai-glow-focus bg-white border border-outline-variant rounded-2xl p-4 transition-all duration-300">
+<div class="flex items-start gap-md">
+<div class="mt-2 p-2 bg-primary-container rounded-lg text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+</div>
+<textarea class="w-full bg-transparent border-none focus:ring-0 text-body-lg placeholder:text-outline py-2 resize-none h-32" placeholder="Ask KarierAI to analyze your path, suggest skills, or review your recent progress..."></textarea>
+</div>
+<div class="flex items-center justify-between mt-md border-t border-slate-50 pt-md">
+<div class="flex gap-sm">
+<button class="p-2 rounded-lg hover:bg-slate-50 text-outline transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="attach_file" style="">attach_file</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-slate-50 text-outline transition-colors" style="">
+<span class="material-symbols-outlined" data-icon="mic" style="">mic</span>
+</button>
+</div>
+<button class="flex items-center gap-sm px-6 py-2.5 bg-gradient-to-r from-violet-600 to-blue-500 text-white rounded-lg font-semibold active:scale-95 transition-all shadow-md shadow-violet-200" style="">
+<span class="text-sm" style="">Generate Insights</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="send" style="">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Cards Bento -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden bg-inverse-surface rounded-2xl p-xl transition-all duration-500 hover:shadow-2xl hover:shadow-indigo-500/10 cursor-pointer border border-white/5">
+<div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-violet-500/20 to-transparent blur-3xl rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center mb-lg shadow-lg group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-white" data-icon="route" style="">route</span>
+</div>
+<h3 class="font-h3 text-h3 text-white mb-sm" style="">Find Your Dream Job</h3>
+<p class="text-body-md text-slate-400 mb-xl" style="">AI-powered job matching based on your evolving skill graph and market trends.</p>
+<div class="flex items-center text-primary-fixed-dim font-semibold gap-2 group-hover:gap-4 transition-all">
+<span class="" style="">Explore roles</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward" style="">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden bg-inverse-surface rounded-2xl p-xl transition-all duration-500 hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer border border-white/5">
+<div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-500/20 to-transparent blur-3xl rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center mb-lg shadow-lg group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-white" data-icon="description" style="">description</span>
+</div>
+<h3 class="font-h3 text-h3 text-white mb-sm" style="">Analyze My CV</h3>
+<p class="text-body-md text-slate-400 mb-xl" style="">Upload your resume to get instant feedback and score your alignment with target roles.</p>
+<div class="flex items-center text-secondary-fixed-dim font-semibold gap-2 group-hover:gap-4 transition-all">
+<span class="" style="">Upload document</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="upload_file" style="">upload_file</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Insight Strip -->
+<section class="mt-xl">
+<div class="glass-panel border border-outline-variant rounded-2xl p-lg flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="trending_up" style="">trending_up</span>
+</div>
+<div>
+<p class="font-h3 text-[16px] text-on-surface" style="">Skill Gaps identified in AWS Lambda</p>
+<p class="text-body-md text-outline" style="">Market demand for your role has increased by 12% this month.</p>
+</div>
+</div>
+<button class="px-4 py-2 border border-outline rounded-lg text-label-caps hover:bg-surface-variant transition-colors" style="">
+                        View Detailed Report
+                    </button>
+</div>
+</section>
+</div>
+</main>
+</body></html>

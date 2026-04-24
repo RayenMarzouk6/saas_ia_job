@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#cfbcff",
+                    "on-primary-fixed-variant": "#4f378a",
+                    "on-background": "#1d1b20",
+                    "on-primary-container": "#e0d2ff",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "tertiary": "#765b00",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-container": "#f2ecf4",
+                    "surface-dim": "#ded8e0",
+                    "tertiary-container": "#c9a74d",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "primary-container": "#6750a4",
+                    "on-surface-variant": "#494551",
+                    "surface-tint": "#6750a4",
+                    "primary-fixed": "#e9ddff",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#cbc4d2",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#322f35",
+                    "inverse-on-surface": "#f5eff7",
+                    "on-surface": "#1d1b20",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#22005d",
+                    "inverse-primary": "#cfbcff",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "on-tertiary-container": "#503d00",
+                    "surface": "#fdf7ff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "tertiary-fixed": "#ffdf93",
+                    "surface-container-high": "#ece6ee",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e6e0e9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#645a7d",
+                    "secondary": "#63597c",
+                    "primary": "#4f378a",
+                    "surface-container-highest": "#e6e0e9",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f8f2fa",
+                    "secondary-container": "#e1d4fd",
+                    "outline": "#7a7582",
+                    "background": "#fdf7ff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "xxxl": "64px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        vertical-align: middle;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      .active-glow {
+        box-shadow: 0 0 20px rgba(124, 58, 237, 0.15), 0 10px 30px rgba(26, 26, 46, 0.04);
+      }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased min-h-screen">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-800/50 shadow-[0_1px_2px_rgba(0,0,0,0.05)] h-16 flex items-center justify-between px-8">
+<div class="flex items-center gap-8">
+<span class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent font-h2">KarierAI</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-all duration-200" href="#">Dashboard</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-all duration-200" href="#">Roadmap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-all duration-200" href="#">Skill Gap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-all duration-200" href="#">Mentors</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-slate-200">
+<img alt="Ahmed Profile" class="h-full w-full object-cover" data-alt="Close-up professional portrait of a confident middle-eastern man in a modern office setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvXcewc9fx8A9Wp6QYv-ZEsbfm5yiRFfMX1f5hv6Xr1FhPYRysAPwtYhg8GrUuu0ZlF9OIbhvJmPMgZraMUDkEYTtFDlrSk_WXCTzR4Kf3BBCEUMYxZP1olGLpyE0TJNsk08PTE8LcGB5ck0Vsrtl0KN9vBoeu8d7uEW04fPGdAfYRZW9gM3lBCp53EuUF15tcmVaW2jRWrJHQtmq626ftBshl_0b-ggmHqkzWUeg3v1Y1qIXJaYHKvPd30J5uBvcwM988-f1q4ELy"/>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-xxl px-lg max-w-6xl mx-auto">
+<!-- Header Section -->
+<div class="text-center mb-xxl space-y-sm">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-primary-container/10 text-primary rounded-full mb-md">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider">Onboarding Phase 2</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-background">Choose Your Specialization</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-2xl mx-auto">Ahmed, we've analyzed your background in Cloud &amp; DevOps. Select your primary focus to tailor your AI career roadmap.</p>
+</div>
+<!-- Specialization Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Web Development -->
+<div class="group relative bg-white border border-outline-variant p-xl rounded-xl hover:border-primary/30 transition-all duration-300 cursor-pointer shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="mb-lg p-sm bg-slate-50 rounded-lg w-fit group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="code">code</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">Web Development</h3>
+<p class="font-body-md text-body-md text-outline">Build modern, scalable web applications using React, Node, and Next.js frameworks.</p>
+</div>
+<!-- Data Science -->
+<div class="group relative bg-white border border-outline-variant p-xl rounded-xl hover:border-primary/30 transition-all duration-300 cursor-pointer shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="mb-lg p-sm bg-slate-50 rounded-lg w-fit group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="insights">insights</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">Data Science</h3>
+<p class="font-body-md text-body-md text-outline">Uncover hidden patterns and build predictive models using advanced statistical techniques.</p>
+</div>
+<!-- Cloud & DevOps (ACTIVE STATE) -->
+<div class="relative bg-white border-2 border-primary p-xl rounded-xl cursor-pointer active-glow ring-4 ring-primary/5">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-blue-500 text-white px-4 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase">
+                    Recommended For You
+                </div>
+<div class="mb-lg p-sm bg-primary/10 rounded-lg w-fit">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="cloud_sync" data-weight="fill" style="font-variation-settings: 'FILL' 1;">cloud_sync</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">Cloud &amp; DevOps</h3>
+<p class="font-body-md text-body-md text-outline">Master AWS, Docker, and K8s to orchestrate high-availability systems and pipelines.</p>
+<div class="mt-lg flex items-center gap-2 text-primary text-[13px] font-semibold">
+<span class="material-symbols-outlined text-[18px]" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                    Selected Focus
+                </div>
+</div>
+<!-- Cybersecurity -->
+<div class="group relative bg-white border border-outline-variant p-xl rounded-xl hover:border-primary/30 transition-all duration-300 cursor-pointer shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="mb-lg p-sm bg-slate-50 rounded-lg w-fit group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="shield_person">shield_person</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">Cybersecurity</h3>
+<p class="font-body-md text-body-md text-outline">Protect digital assets and infrastructure from sophisticated cyber threats and vulnerabilities.</p>
+</div>
+<!-- UI/UX Design -->
+<div class="group relative bg-white border border-outline-variant p-xl rounded-xl hover:border-primary/30 transition-all duration-300 cursor-pointer shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="mb-lg p-sm bg-slate-50 rounded-lg w-fit group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="palette">palette</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">UI/UX Design</h3>
+<p class="font-body-md text-body-md text-outline">Craft beautiful, intuitive user experiences through research and high-fidelity prototyping.</p>
+</div>
+<!-- AI & Machine Learning -->
+<div class="group relative bg-white border border-outline-variant p-xl rounded-xl hover:border-primary/30 transition-all duration-300 cursor-pointer shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="mb-lg p-sm bg-slate-50 rounded-lg w-fit group-hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="psychology">psychology</span>
+</div>
+<h3 class="font-h3 text-h3 mb-xs text-on-surface">AI &amp; Machine Learning</h3>
+<p class="font-body-md text-body-md text-outline">Architect intelligent systems and neural networks to solve complex automation problems.</p>
+</div>
+</div>
+<!-- Action Section -->
+<div class="mt-xxl flex flex-col items-center gap-md">
+<button class="w-full max-w-md py-4 rounded-lg bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold text-body-lg shadow-lg shadow-primary/20 hover:brightness-110 transition-all active:scale-[0.98]">
+                Continue to Dashboard
+            </button>
+<p class="font-label-caps text-label-caps text-outline uppercase">You can change this later in your profile settings</p>
+</div>
+</main>
+<!-- Visual Accents (Glassmorphic) -->
+<div class="fixed -bottom-32 -left-32 w-96 h-96 bg-primary/5 rounded-full blur-[120px] -z-10"></div>
+<div class="fixed -top-32 -right-32 w-96 h-96 bg-blue-500/5 rounded-full blur-[120px] -z-10"></div>
+</body></html>

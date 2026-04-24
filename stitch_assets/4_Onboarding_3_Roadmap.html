@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KarierAI - Your Personal Roadmap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#cfbcff",
+                    "on-primary-fixed-variant": "#4f378a",
+                    "on-background": "#1d1b20",
+                    "on-primary-container": "#e0d2ff",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "tertiary": "#765b00",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-container": "#f2ecf4",
+                    "surface-dim": "#ded8e0",
+                    "tertiary-container": "#c9a74d",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "primary-container": "#6750a4",
+                    "on-surface-variant": "#494551",
+                    "surface-tint": "#6750a4",
+                    "primary-fixed": "#e9ddff",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#cbc4d2",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#322f35",
+                    "inverse-on-surface": "#f5eff7",
+                    "on-surface": "#1d1b20",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#22005d",
+                    "inverse-primary": "#cfbcff",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "on-tertiary-container": "#503d00",
+                    "surface": "#fdf7ff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "tertiary-fixed": "#ffdf93",
+                    "surface-container-high": "#ece6ee",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e6e0e9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#645a7d",
+                    "secondary": "#63597c",
+                    "primary": "#4f378a",
+                    "surface-container-highest": "#e6e0e9",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f8f2fa",
+                    "secondary-container": "#e1d4fd",
+                    "outline": "#7a7582",
+                    "background": "#fdf7ff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "xxxl": "64px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(229, 231, 235, 0.5);
+        }
+        .roadmap-glow {
+            filter: drop-shadow(0 0 15px rgba(124, 58, 237, 0.15));
+        }
+    </style>
+</head>
+<body class="bg-white font-body-md text-on-surface min-h-screen flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="absolute -top-1/4 -right-1/4 w-[600px] h-[600px] bg-primary-fixed-dim/20 rounded-full blur-[120px]"></div>
+<div class="absolute -bottom-1/4 -left-1/4 w-[600px] h-[600px] bg-secondary-container/30 rounded-full blur-[120px]"></div>
+</div>
+<main class="relative z-10 w-full max-w-[1200px] px-lg flex flex-col items-center text-center">
+<div class="mb-xxl w-full max-w-2xl mx-auto flex flex-col items-center">
+<div class="relative w-full aspect-[4/3] max-h-[400px] mb-xl roadmap-glow">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+<div class="glass-card p-6 rounded-xl flex flex-col items-center gap-4 transform -rotate-2 hover:rotate-0 transition-all duration-500 hover:scale-105 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+</div>
+<h4 class="font-h3 text-body-lg text-on-surface">Skill Analysis</h4>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full"></div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col items-center gap-4 transform translate-y-8 z-10 scale-110 shadow-xl border-primary/20">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-violet-600 to-blue-500 flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="auto_awesome" data-weight="fill">auto_awesome</span>
+</div>
+<h4 class="font-h2 text-h3 text-on-surface">AI Path</h4>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-violet-600 to-blue-500 h-full w-[70%]"></div>
+</div>
+<span class="text-label-caps text-primary uppercase">Optimizing...</span>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col items-center gap-4 transform rotate-2 hover:rotate-0 transition-all duration-500 hover:scale-105 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="work_outline">work_outline</span>
+</div>
+<h4 class="font-h3 text-body-lg text-on-surface">Job Match</h4>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[20%]"></div>
+</div>
+</div>
+</div>
+</div>
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-20" viewbox="0 0 800 400">
+<path class="text-primary" d="M 150 200 Q 400 100 650 200" fill="none" stroke="currentColor" stroke-dasharray="8 8" stroke-width="2"></path>
+</svg>
+</div>
+<h1 class="font-h1 text-h1 text-on-background mb-md">Your Personal Roadmap</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-md mx-auto">
+                Step-by-step guidance tailored to your career goals. 
+                Our AI analyzes thousands of career paths to find yours.
+            </p>
+</div>
+<div class="flex flex-col items-center gap-xl w-full">
+<button class="px-xxxl py-md bg-gradient-to-r from-violet-600 to-blue-500 text-white font-h2 text-body-lg rounded-lg shadow-[0_10px_20px_rgba(124,58,237,0.3)] hover:brightness-110 active:scale-95 transition-all duration-200">
+                Get Started
+            </button>
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-surface-container-highest"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-highest"></div>
+<div class="w-8 h-2 rounded-full bg-gradient-to-r from-violet-600 to-blue-500"></div>
+</div>
+</div>
+<div class="mt-xxl flex items-center gap-sm glass-card px-md py-sm rounded-full">
+<div class="flex -space-x-2">
+<img alt="User 1" class="w-6 h-6 rounded-full border-2 border-white" data-alt="portrait of a young professional man smiling against a soft blurred office background with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7pYFp0XjbrhyCODllswMzmwTNnA5sWMC4_6qo_waxk80Wo2ZTZxs2QzyjwAHB24iqmKB4oSsjrKtartmBegRKnt5oxaRrYuDbtnuWrvnQudJvPmrycy2YjTkEf3CX0mFUawIcsKqTDphsBeEVsrTObUpk0G7gb_pLinlwBRqL_08eHDuxXNQEr-BBrv16ez362cb_z2aQPhlkUydl7JWW-DDqLwQJuB82JapLK7Kat-EBa9CBhlsnnmDOasjbxh7Z1o3SEcc7kFEc"/>
+<img alt="User 2" class="w-6 h-6 rounded-full border-2 border-white" data-alt="close-up portrait of a woman professional with confident expression in a sunlit modern workplace setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCetvS2CYoPDWknqd3rG7YKTUyUQXKWl9zngzau5w-NsOLxB4TDOZwWyRviiVrEHW8gOeHj-8PkkLYAzrw5H4xiuuoGWrfTsXxUhhkqyl06YB6uoFUeVbmyFqhSCkxn0ZZgwqFC13KgHOYdYHBCaL9MmYJK3X2h2SOufH9uV2jb7cPhjPBJ3_ArtzkfuVxTlYoMv_f7O12H8S_Dptg8q7eXNLKmCE1BxdebbDpROYGIyswhirVmOGp_55iZtfqsPDGYfmqzKOsIryvY"/>
+<img alt="User 3" class="w-6 h-6 rounded-full border-2 border-white" data-alt="headshot of a smiling male professional with glasses in a bright minimal studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0gMvCK4fUgSdXBB2Lr3b55Q4rx3QZM3OXnZ7Crqd9AE3H2vJaclscKPpnG_efMuMzgk--CtoA_cYrFLlnXzilAEuk7R9DFeja756gmSq1EXZjyv6AWpgKykKaQKSvJHLVgsmXypBP1TVzYjJqM_CCX4DXg9XkKo6_4QT9hEpNT0aO-SupUeGYMO9bBfZv6MBJXG0xYcqlRn8AHlVhfv68u0CXdqOOAwob1AagHUqVEi7VuBXwjffqZQlzZoDx05Vc7OimC9MHbh6C"/>
+</div>
+<span class="font-label-caps text-outline text-[10px]">Joined by 12,000+ experts</span>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KarierAI - Secure Authentication</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#cfbcff",
+                    "on-primary-fixed-variant": "#4f378a",
+                    "on-background": "#1d1b20",
+                    "on-primary-container": "#e0d2ff",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "tertiary": "#765b00",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-container": "#f2ecf4",
+                    "surface-dim": "#ded8e0",
+                    "tertiary-container": "#c9a74d",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "primary-container": "#6750a4",
+                    "on-surface-variant": "#494551",
+                    "surface-tint": "#6750a4",
+                    "primary-fixed": "#e9ddff",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#cbc4d2",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#322f35",
+                    "inverse-on-surface": "#f5eff7",
+                    "on-surface": "#1d1b20",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#22005d",
+                    "inverse-primary": "#cfbcff",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "on-tertiary-container": "#503d00",
+                    "surface": "#fdf7ff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "tertiary-fixed": "#ffdf93",
+                    "surface-container-high": "#ece6ee",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e6e0e9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#645a7d",
+                    "secondary": "#63597c",
+                    "primary": "#4f378a",
+                    "surface-container-highest": "#e6e0e9",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f8f2fa",
+                    "secondary-container": "#e1d4fd",
+                    "outline": "#7a7582",
+                    "background": "#fdf7ff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "xxxl": "64px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-glow {
+            box-shadow: 0px 10px 30px rgba(26, 26, 46, 0.04), 0px 20px 40px rgba(124, 58, 237, 0.05);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
+        }
+        .primary-gradient:hover {
+            filter: brightness(1.1);
+            box-shadow: 0 0 20px rgba(124, 58, 237, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-[#F5F7FA] min-h-screen flex items-center justify-center font-body-md text-on-background selection:bg-primary-fixed-dim">
+<div class="relative w-full max-w-[480px] px-lg py-xxl">
+<!-- Branding Header -->
+<div class="text-center mb-xl">
+<div class="inline-flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent font-h2">KarierAI</span>
+</div>
+<h1 class="font-h2 text-h2 text-on-surface">Accelerate your path</h1>
+<p class="font-body-md text-outline mt-xs">Log in to continue your career journey.</p>
+</div>
+<!-- Auth Card -->
+<div class="bg-white rounded-xl border border-outline-variant glass-glow overflow-hidden">
+<!-- Tabs -->
+<div class="flex border-b border-outline-variant">
+<button class="flex-1 py-md font-label-caps text-primary border-b-2 border-primary transition-all">SIGN IN</button>
+<button class="flex-1 py-md font-label-caps text-outline hover:text-on-surface transition-all">REGISTER</button>
+</div>
+<!-- Form Content -->
+<div class="p-xl space-y-lg">
+<form class="space-y-md">
+<!-- Full Name Field (Optional for Sign In, shown for visual context) -->
+<div class="space-y-xs opacity-50 pointer-events-none select-none">
+<label class="font-label-caps text-on-surface-variant block uppercase text-[10px]">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">person</span>
+<input class="w-full pl-10 pr-md py-[10px] rounded-lg border border-outline-variant bg-surface-container-low text-body-md focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" disabled="" placeholder="Ahmed" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="space-y-xs">
+<label class="font-label-caps text-on-surface-variant block uppercase text-[10px]">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">mail</span>
+<input class="w-full pl-10 pr-md py-[10px] rounded-lg border border-outline-variant bg-white text-body-md focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-on-surface-variant block uppercase text-[10px]">Password</label>
+<a class="text-[11px] font-semibold text-primary hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">lock</span>
+<input class="w-full pl-10 pr-md py-[10px] rounded-lg border border-outline-variant bg-white text-body-md focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="••••••••" type="password"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline text-[20px] cursor-pointer hover:text-primary">visibility_off</span>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full primary-gradient text-white font-label-caps py-md rounded-lg transition-all duration-200 mt-sm flex items-center justify-center gap-sm" type="submit">
+                        SIGN IN
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center py-sm">
+<div class="flex-grow border-t border-outline-variant"></div>
+<span class="flex-shrink mx-4 text-outline font-label-caps text-[10px]">OR CONTINUE WITH</span>
+<div class="flex-grow border-t border-outline-variant"></div>
+</div>
+<!-- Secondary Social Auth -->
+<div class="grid grid-cols-1 gap-md">
+<button class="w-full flex items-center justify-center gap-sm bg-white border border-outline-variant py-[10px] rounded-lg hover:bg-surface-container-low transition-all group">
+<img alt="Google Logo" class="w-5 h-5 group-hover:scale-110 transition-transform" data-alt="Official Google multi-colored 'G' brand logo on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_EfNntE49-q2Wvhc1X5mmjLkm5W8Y92cmKEdZK5VOHRg1xoRleHQJG8j1ZGVUPun4R6jRTIQwEeqxC216DWTbcTD40vgiwbacI-o9pC03fHFfgMpYjOVT2YJNEInEirY8-0fk5S10UcBei9u8NMi2v77tQqRGA-hw8I2UORfQY4Zi97-475R68FFevHZAUa0Pb6M0ZYoGxK82K0zoOd1LDIfFIPWK41t8konMB_ABoZqPOAnoy74YXGZZPeWcEYKcJc99aqQpnBH6"/>
+<span class="font-label-caps text-on-surface">GOOGLE</span>
+</button>
+</div>
+</div>
+<!-- Footer -->
+<div class="bg-surface-container-low p-md text-center border-t border-outline-variant">
+<p class="text-[12px] text-outline">
+                    By continuing, you agree to KarierAI's 
+                    <a class="text-primary-container font-semibold hover:underline" href="#">Terms of Service</a> 
+                    and 
+                    <a class="text-primary-container font-semibold hover:underline" href="#">Privacy Policy</a>.
+                </p>
+</div>
+</div>
+<!-- Decorative Subtle Background Elements -->
+<div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/5 blur-[120px] rounded-full z-[-1]"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-tertiary-container/5 blur-[120px] rounded-full z-[-1]"></div>
+</div>
+</body></html>

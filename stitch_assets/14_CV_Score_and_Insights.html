@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CV Analysis Results | KarierAI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#cfbcff",
+                    "on-primary-fixed-variant": "#4f378a",
+                    "on-background": "#1d1b20",
+                    "on-primary-container": "#e0d2ff",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "tertiary": "#765b00",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-container": "#f2ecf4",
+                    "surface-dim": "#ded8e0",
+                    "tertiary-container": "#c9a74d",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "primary-container": "#6750a4",
+                    "on-surface-variant": "#494551",
+                    "surface-tint": "#6750a4",
+                    "primary-fixed": "#e9ddff",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#cbc4d2",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#322f35",
+                    "inverse-on-surface": "#f5eff7",
+                    "on-surface": "#1d1b20",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#22005d",
+                    "inverse-primary": "#cfbcff",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "on-tertiary-container": "#503d00",
+                    "surface": "#fdf7ff",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "tertiary-fixed": "#ffdf93",
+                    "surface-container-high": "#ece6ee",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e6e0e9",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#645a7d",
+                    "secondary": "#63597c",
+                    "primary": "#4f378a",
+                    "surface-container-highest": "#e6e0e9",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f8f2fa",
+                    "secondary-container": "#e1d4fd",
+                    "outline": "#7a7582",
+                    "background": "#fdf7ff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "xxxl": "64px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h2": ["Plus Jakarta Sans"],
+                    "h3": ["Plus Jakarta Sans"],
+                    "h1": ["Plus Jakarta Sans"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .gauge-gradient {
+        background: conic-gradient(from 180deg at 50% 50%, #4f378a 0deg, #6750a4 260deg, transparent 260deg);
+      }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-800/50 shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex items-center justify-between px-8 h-16 w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent">KarierAI</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200" href="#">Dashboard</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-indigo-600 dark:text-indigo-400 border-b-2 border-indigo-600" href="#">Roadmap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200" href="#">Skill Gap</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50 hover:text-indigo-600 transition-all duration-200" href="#">Mentors</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full active:scale-95 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full active:scale-95 transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-white shadow-sm">
+<img alt="Ahmed - Cloud &amp; DevOps Specialist" data-alt="professional headshot of a smiling middle-eastern man in a sharp blue blazer against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQIRJ0OF7S86IidOw_cDxyARgw4k_UhAeP_7Bf1ul65a8WVEpTEQWtdRICjnh9VYgI5WRyghkDEEjhol15sRMkAK7iYPwgYlzEPbzhsBjMmonv5fy328oCFut2MkepOIIBYGIJKFBQ85pZn0HO9GePMSh4-IxvO1SMd4L4CguTZm3JoF2A3QaHUklfx_OkHtfwCIbkdsItTe23T2NyLKLj2tL7fv3EOpW_aK_3hIK4iqk4QXUMuoQ7VhD2ezvxadMLaGwLKAXll6G6"/>
+</div>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="h-screen w-64 border-r fixed left-0 top-0 pt-20 bg-slate-50 flex flex-col h-full py-4 gap-2 border-r border-slate-200 dark:border-slate-800 hidden lg:flex">
+<div class="px-6 mb-6">
+<div class="flex items-center gap-3 p-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-white font-bold">A</div>
+<div>
+<p class="font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-on-surface">Ahmed</p>
+<p class="text-[11px] text-slate-500">Cloud &amp; DevOps</p>
+</div>
+</div>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 mx-2 my-1 p-3 hover:bg-slate-100 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span> Overview
+            </a>
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold bg-white text-violet-600 shadow-sm rounded-lg mx-2 my-1 p-3" href="#">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">route</span> Career Path
+            </a>
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 mx-2 my-1 p-3 hover:bg-slate-100 transition-colors" href="#">
+<span class="material-symbols-outlined">psychology</span> Skill Lab
+            </a>
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 mx-2 my-1 p-3 hover:bg-slate-100 transition-colors" href="#">
+<span class="material-symbols-outlined">auto_awesome</span> AI Insights
+            </a>
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 mx-2 my-1 p-3 hover:bg-slate-100 transition-colors" href="#">
+<span class="material-symbols-outlined">work_outline</span> Job Matching
+            </a>
+</div>
+<div class="mt-auto px-4 pb-4">
+<div class="bg-primary-container rounded-xl p-4 text-white">
+<p class="text-[12px] font-bold mb-2 uppercase tracking-wider opacity-80">Pro Plan</p>
+<p class="text-[13px] font-medium mb-3">Get advanced CV insights and mentor access.</p>
+<button class="w-full bg-white text-primary font-bold py-2 rounded-lg text-[12px] active:scale-95 transition-transform">Upgrade to Pro</button>
+</div>
+<div class="mt-4 space-y-1">
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 p-3 hover:bg-slate-100 rounded-lg" href="#">
+<span class="material-symbols-outlined">help_outline</span> Help Center
+                </a>
+<a class="flex items-center gap-3 font-['Plus_Jakarta_Sans'] text-[13px] font-semibold text-slate-500 p-3 hover:bg-slate-100 rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span> Logout
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 px-8 pb-12 min-h-screen">
+<div class="max-w-7xl mx-auto">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-6">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface mb-2">CV Analysis Results</h1>
+<p class="text-body-lg font-body-lg text-outline">Tailored insights for your Cloud &amp; DevOps transition.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 border border-outline text-on-surface font-semibold rounded-lg flex items-center gap-2 bg-white hover:bg-slate-50 transition-all">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                        Download PDF
+                    </button>
+<button class="px-6 py-3 bg-gradient-to-r from-violet-600 to-blue-500 text-white font-semibold rounded-lg shadow-lg hover:brightness-110 active:scale-95 transition-all">
+                        Improve My CV
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-lg">
+<!-- Score Gauge Card -->
+<div class="col-span-12 lg:col-span-4 bg-white border border-slate-200 rounded-xl p-8 shadow-[0_10px_30px_rgba(26,26,46,0.04)] flex flex-col items-center justify-center text-center">
+<div class="relative w-48 h-48 flex items-center justify-center mb-6">
+<!-- Custom Gradient Gauge Shape -->
+<div class="absolute inset-0 rounded-full border-[12px] border-slate-100"></div>
+<div class="absolute inset-0 rounded-full border-[12px] border-transparent gauge-gradient"></div>
+<div class="flex flex-col items-center">
+<span class="font-h1 text-h1 text-primary">72</span>
+<span class="text-label-caps font-label-caps text-outline">OUT OF 100</span>
+</div>
+</div>
+<h3 class="font-h3 text-h3 text-on-surface mb-2">Ready for Action</h3>
+<p class="text-body-md font-body-md text-outline">Your CV is stronger than 68% of candidates in your niche.</p>
+<div class="mt-6 flex items-center gap-2 px-4 py-2 bg-emerald-50 text-emerald-700 rounded-full text-xs font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm" data-weight="fill" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+                        +14% from last scan
+                    </div>
+</div>
+<!-- Weaknesses Section -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-lg">
+<div class="bg-white border border-slate-200 rounded-xl p-8 shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-h3 text-h3 flex items-center gap-3">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">report</span>
+                                Critical Weaknesses
+                            </h3>
+<span class="text-label-caps font-label-caps text-error bg-error-container px-3 py-1 rounded-full">High Impact</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Weakness Card 1 -->
+<div class="p-4 rounded-xl bg-red-50/50 border border-red-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-error">cloud_off</span>
+<p class="font-body-md font-semibold text-on-surface">Missing cloud keywords</p>
+<p class="text-xs text-outline leading-relaxed">System failed to detect AWS or GCP mentions in your core experience section.</p>
+</div>
+<!-- Weakness Card 2 -->
+<div class="p-4 rounded-xl bg-red-50/50 border border-red-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-error">terminal</span>
+<p class="font-body-md font-semibold text-on-surface">No DevOps tools</p>
+<p class="text-xs text-outline leading-relaxed">Infrastructure as Code tools like Terraform or Ansible are completely absent.</p>
+</div>
+<!-- Weakness Card 3 -->
+<div class="p-4 rounded-xl bg-red-50/50 border border-red-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-error">analytics</span>
+<p class="font-body-md font-semibold text-on-surface">Weak project metrics</p>
+<p class="text-xs text-outline leading-relaxed">Bullet points lack quantifiable results like 'reduced latency' or 'cut costs'.</p>
+</div>
+</div>
+</div>
+<!-- Suggestions Section -->
+<div class="bg-white border border-slate-200 rounded-xl p-8 shadow-[0_10px_30px_rgba(26,26,46,0.04)]">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-h3 text-h3 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                                AI Suggestions
+                            </h3>
+<span class="text-label-caps font-label-caps text-primary bg-primary-container/10 px-3 py-1 rounded-full">Pro Recommended</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Suggestion Card 1 -->
+<div class="p-4 rounded-xl bg-indigo-50/30 border border-indigo-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+<p class="font-body-md font-semibold text-on-surface">Add certifications</p>
+<p class="text-xs text-outline leading-relaxed">Highlight your AWS Certified Developer associate in a dedicated section.</p>
+</div>
+<!-- Suggestion Card 2 -->
+<div class="p-4 rounded-xl bg-indigo-50/30 border border-indigo-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary">published_with_changes</span>
+<p class="font-body-md font-semibold text-on-surface">Include CI/CD tools</p>
+<p class="text-xs text-outline leading-relaxed">Explicitly mention Jenkins or GitHub Actions used in your latest projects.</p>
+</div>
+<!-- Suggestion Card 3 -->
+<div class="p-4 rounded-xl bg-indigo-50/30 border border-indigo-100 flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary">calculate</span>
+<p class="font-body-md font-semibold text-on-surface">Use measurable outcomes</p>
+<p class="text-xs text-outline leading-relaxed">Rewrite project descriptions to include 2-3 specific percentage-based wins.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Detail Grid -->
+<div class="mt-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Skill Map -->
+<div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+<h4 class="font-h3 text-body-lg font-bold mb-4">Top Matched Skills</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-xs font-medium">Kubernetes</span>
+<span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-xs font-medium">Docker</span>
+<span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-xs font-medium">Python</span>
+<span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-xs font-medium">Linux Admin</span>
+<span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-xs font-medium">Microservices</span>
+</div>
+</div>
+<!-- Keyword Density -->
+<div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+<h4 class="font-h3 text-body-lg font-bold mb-4">Keyword Density</h4>
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-slate-600">DevOps</span>
+<div class="w-32 h-2 bg-slate-100 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-slate-600">Automation</span>
+<div class="w-32 h-2 bg-slate-100 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[40%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- ATS Compatibility -->
+<div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm flex items-center gap-4">
+<div class="p-3 bg-indigo-50 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">task_alt</span>
+</div>
+<div>
+<h4 class="font-h3 text-body-lg font-bold">ATS Ready</h4>
+<p class="text-xs text-outline">Your formatting is optimized for modern recruiters.</p>
+</div>
+</div>
+</div>
+<!-- Footer-style CTA -->
+<div class="mt-xl p-xl bg-slate-900 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-h2 text-h2 text-white mb-2">Ready to land your dream role?</h2>
+<p class="text-slate-400">Our AI can automatically rewrite your weaknesses into strengths.</p>
+</div>
+<button class="relative z-10 px-8 py-4 bg-white text-slate-900 font-bold rounded-xl hover:bg-slate-100 transition-all active:scale-95">
+                    Start AI Optimization
+                </button>
+<!-- Decorative background elements -->
+<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-violet-500/20 rounded-full blur-3xl"></div>
+<div class="absolute -left-10 -top-10 w-48 h-48 bg-blue-500/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-white/90 backdrop-blur-lg border-t-0 py-3 px-6 flex justify-between items-center z-50 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center gap-1 text-indigo-600">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-[10px] font-bold">Overview</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">route</span>
+<span class="text-[10px] font-bold">Roadmap</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">psychology</span>
+<span class="text-[10px] font-bold">Lab</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">work_outline</span>
+<span class="text-[10px] font-bold">Jobs</span>
+</button>
+</nav>
+</body></html>

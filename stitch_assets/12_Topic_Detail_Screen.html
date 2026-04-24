@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Docker Fundamentals - KarierAI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#cfbcff",
+                        "on-primary-fixed-variant": "#4f378a",
+                        "on-background": "#1d1b20",
+                        "on-primary-container": "#e0d2ff",
+                        "secondary-fixed-dim": "#cdc0e9",
+                        "tertiary": "#765b00",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-container": "#f2ecf4",
+                        "surface-dim": "#ded8e0",
+                        "tertiary-container": "#c9a74d",
+                        "tertiary-fixed-dim": "#e7c365",
+                        "primary-container": "#6750a4",
+                        "on-surface-variant": "#494551",
+                        "surface-tint": "#6750a4",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#cbc4d2",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#322f35",
+                        "inverse-on-surface": "#f5eff7",
+                        "on-surface": "#1d1b20",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#22005d",
+                        "inverse-primary": "#cfbcff",
+                        "on-secondary-fixed-variant": "#4b4263",
+                        "on-tertiary-container": "#503d00",
+                        "surface": "#fdf7ff",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "tertiary-fixed": "#ffdf93",
+                        "surface-container-high": "#ece6ee",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e6e0e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#645a7d",
+                        "secondary": "#63597c",
+                        "primary": "#4f378a",
+                        "surface-container-highest": "#e6e0e9",
+                        "on-secondary-fixed": "#1f1635",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f8f2fa",
+                        "secondary-container": "#e1d4fd",
+                        "outline": "#7a7582",
+                        "background": "#fdf7ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "sm": "8px",
+                        "xxl": "48px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "xxxl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(229, 231, 235, 0.5);
+            box-shadow: 0px 10px 30px rgba(26, 26, 46, 0.04);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #7c3ae6 0%, #3b82f6 100%);
+        }
+        .ai-glow {
+            box-shadow: 0px 20px 40px rgba(124, 58, 237, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-800/50 shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex items-center justify-between px-8 h-16 w-full font-['Plus_Jakarta_Sans'] text-sm font-medium tracking-tight">
+<div class="flex items-center gap-8">
+<span class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent">KarierAI</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-slate-500 hover:text-indigo-600 transition-all duration-200" href="#">Dashboard</a>
+<a class="text-indigo-600 border-b-2 border-indigo-600 h-16 flex items-center" href="#">Roadmap</a>
+<a class="text-slate-500 hover:text-indigo-600 transition-all duration-200" href="#">Skill Gap</a>
+<a class="text-slate-500 hover:text-indigo-600 transition-all duration-200" href="#">Mentors</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-slate-200">
+<img alt="Ahmed - Cloud &amp; DevOps Specialist" data-alt="Close-up professional portrait of a tech specialist with a friendly expression, minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1MZrtHcUu8xnobF3YyjhEN17Y7v0az70uI4Zj69yEQTC1rOZDKSl9397-Q5G7uA8zQ0UDTvjPuuZNjrJqwz5pfS5BgG200grb8y2XaMchSnh-4dO_ZApBdoXrPs7dlnpMrSyE0dafP4ad4R7SRjQVOJnXmdSkwUyy-rTTnRbMqU8wuEOlAOUbDD7jQxnBfVGhI5V9O-ebFhcK87vMo5Xhr8Jg7pMdhYA72OVhpD8KEp7lZCX42fISQkEMRllJb1ObN9hAL6XACy_D"/>
+</div>
+</div>
+</nav>
+<!-- SideNavBar (Suppressed for focused learning environment as per Shell Visibility Rule) -->
+<!-- Main Content Canvas -->
+<main class="pt-xxxl pb-xxxl px-lg min-h-screen flex flex-col items-center justify-center">
+<!-- Learning Environment Header -->
+<div class="max-w-4xl w-full text-center mb-xl">
+<div class="inline-flex items-center gap-sm px-md py-xs bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps mb-md">
+<span class="material-symbols-outlined text-[14px]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                AI RECOMMENDED PATH
+            </div>
+<h1 class="font-h1 text-h1 text-on-background mb-sm">Docker Fundamentals</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-2xl mx-auto">
+                Master the art of containerization. Learn to package, distribute, and run applications consistently across any environment using Docker's powerful ecosystem.
+            </p>
+</div>
+<!-- Central Focused Learning Card -->
+<div class="max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+<!-- Main Content Area -->
+<div class="lg:col-span-8 space-y-lg">
+<div class="glass-card rounded-xl p-xl relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 primary-gradient"></div>
+<div class="flex justify-between items-start mb-lg">
+<div>
+<h2 class="font-h2 text-h2 text-on-background">Introduction to Containers</h2>
+<p class="text-outline mt-xs">Unit 1: The Core Architecture</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary px-sm py-xs bg-primary-fixed rounded">1.5 WEEKS TOTAL</span>
+</div>
+</div>
+<div class="aspect-video bg-surface-container rounded-lg mb-xl flex items-center justify-center group cursor-pointer overflow-hidden border border-outline-variant/30">
+<img class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist 3D representation of digital shipping containers stacked neatly in a clean white industrial space with violet lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD-J2DWKDWvjAS0aizqLcrosjGCP7iibbC7OriREQ_5dr1N495A0idQO8nj2GMDh0D3mz3ErIQs0n0IYfDP75Ao8Fjg487Ai9p5N868THxh5hIrGPrxTcda7_paEJFUDEGzs_pBe6wrlhWs0n6w_lq0OEs_jJkzeTVtwMeXPuCOI5-iVgITlN3eesDwaPeUDv2KXIGbh-_LSg5mKZeixvyHkesayMrpbftOtxsnEOGfqaBfVPnbomnf04kbK5nxoGz722dcmMrvya-"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 rounded-full bg-white/90 backdrop-blur-md flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<div class="space-y-md text-on-surface-variant font-body-lg">
+<p>Containerization is a lightweight alternative to full machine virtualization that involves encapsulating an application in a container with its own operating environment. This provides the benefits of isolation and portability while remaining efficient.</p>
+<ul class="space-y-sm">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle">check_circle</span>
+<span>Consistency across development, testing, and production.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle">check_circle</span>
+<span>Isolated environments for multiple applications on one host.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Footer Navigation Actions -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-md pt-md">
+<button class="w-full sm:w-auto px-xxl py-md rounded-lg font-h3 text-body-lg text-white primary-gradient shadow-lg hover:brightness-110 transition-all active:scale-95 flex items-center justify-center gap-sm">
+                        Continue Learning
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full sm:w-auto px-xxl py-md rounded-lg font-h3 text-body-lg text-primary border border-primary hover:bg-primary/5 transition-all active:scale-95">
+                        Mark as Complete
+                    </button>
+</div>
+</div>
+<!-- Sidebar / Stats Area -->
+<div class="lg:col-span-4 space-y-lg">
+<!-- Progress Bento Card -->
+<div class="glass-card rounded-xl p-lg ai-glow">
+<h3 class="font-h3 text-h3 mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="insights">insights</span>
+                        Your Progress
+                    </h3>
+<div class="mb-lg">
+<div class="flex justify-between items-end mb-sm">
+<span class="font-label-caps text-label-caps text-outline">CURRENT STATUS</span>
+<span class="text-primary font-bold">Day 2 of 5</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full primary-gradient rounded-full" style="width: 40%;"></div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div class="p-md bg-surface-container-low rounded-lg border border-outline-variant/20">
+<div class="text-primary font-black text-xl">40%</div>
+<div class="text-[10px] font-label-caps text-outline">COMPLETED</div>
+</div>
+<div class="p-md bg-surface-container-low rounded-lg border border-outline-variant/20">
+<div class="text-primary font-black text-xl">3</div>
+<div class="text-[10px] font-label-caps text-outline">TASKS LEFT</div>
+</div>
+</div>
+</div>
+<!-- Up Next Card -->
+<div class="glass-card rounded-xl p-lg">
+<h3 class="font-label-caps text-label-caps text-outline mb-md uppercase tracking-widest">Upcoming Topics</h3>
+<div class="space-y-md">
+<div class="flex items-center gap-md group cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined text-outline group-hover:text-primary" data-icon="inventory_2">inventory_2</span>
+</div>
+<div>
+<div class="font-semibold text-sm">Docker Images &amp; Hub</div>
+<div class="text-xs text-outline">Day 3 • 45 mins</div>
+</div>
+</div>
+<div class="flex items-center gap-md group cursor-pointer opacity-50">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="settings_input_component">settings_input_component</span>
+</div>
+<div>
+<div class="font-semibold text-sm">Docker Networking</div>
+<div class="text-xs text-outline">Day 4 • 60 mins</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Support Card -->
+<div class="glass-card rounded-xl p-lg bg-gradient-to-br from-indigo-50 to-white">
+<div class="flex items-center gap-sm mb-sm text-primary">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+<span class="font-label-caps text-label-caps">AI MENTOR TIP</span>
+</div>
+<p class="text-sm text-on-surface-variant italic">
+                        "Focus on the difference between images and containers today. Think of images as blueprints and containers as the actual buildings."
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Suppressed for focused task environment) -->
+</body></html>

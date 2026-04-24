@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KarierAI - Discover Your Potential</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#cfbcff",
+                        "on-primary-fixed-variant": "#4f378a",
+                        "on-background": "#1d1b20",
+                        "on-primary-container": "#e0d2ff",
+                        "secondary-fixed-dim": "#cdc0e9",
+                        "tertiary": "#765b00",
+                        "secondary-fixed": "#e9ddff",
+                        "surface-container": "#f2ecf4",
+                        "surface-dim": "#ded8e0",
+                        "tertiary-container": "#c9a74d",
+                        "tertiary-fixed-dim": "#e7c365",
+                        "primary-container": "#6750a4",
+                        "on-surface-variant": "#494551",
+                        "surface-tint": "#6750a4",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#cbc4d2",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#322f35",
+                        "inverse-on-surface": "#f5eff7",
+                        "on-surface": "#1d1b20",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#22005d",
+                        "inverse-primary": "#cfbcff",
+                        "on-secondary-fixed-variant": "#4b4263",
+                        "on-tertiary-container": "#503d00",
+                        "surface": "#fdf7ff",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-bright": "#fdf7ff",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "tertiary-fixed": "#ffdf93",
+                        "surface-container-high": "#ece6ee",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e6e0e9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#645a7d",
+                        "secondary": "#63597c",
+                        "primary": "#4f378a",
+                        "surface-container-highest": "#e6e0e9",
+                        "on-secondary-fixed": "#1f1635",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f8f2fa",
+                        "secondary-container": "#e1d4fd",
+                        "outline": "#7a7582",
+                        "background": "#fdf7ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "sm": "8px",
+                        "xxl": "48px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "xxxl": "64px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h2": ["Plus Jakarta Sans"],
+                        "h3": ["Plus Jakarta Sans"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h3": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md">
+<!-- Onboarding Container -->
+<main class="min-h-screen flex flex-col items-center justify-center px-lg bg-gradient-to-br from-white via-surface-container-low to-secondary-container/10">
+<!-- Top Branding (Optional, kept minimal) -->
+<header class="fixed top-0 left-0 w-full p-xl flex justify-center">
+<h1 class="text-xl font-black bg-gradient-to-r from-violet-600 to-blue-500 bg-clip-text text-transparent font-h1">KarierAI</h1>
+</header>
+<div class="w-full max-w-xl flex flex-col items-center text-center space-y-xxl">
+<!-- Illustration Section -->
+<div class="relative w-72 h-72 flex items-center justify-center">
+<!-- Background decorative elements -->
+<div class="absolute inset-0 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -top-4 -right-4 w-12 h-12 bg-tertiary-fixed rounded-full blur-xl opacity-50"></div>
+<!-- Main Illustration Card -->
+<div class="relative glass-card border border-outline-variant/30 rounded-3xl p-xl shadow-[0px_20px_40px_rgba(124,58,237,0.1)] flex items-center justify-center">
+<div class="relative">
+<!-- Compass Icon / Path Visualization -->
+<div class="w-40 h-40 rounded-full border-4 border-dashed border-primary/20 flex items-center justify-center">
+<div class="w-32 h-32 rounded-full bg-gradient-to-tr from-primary to-primary-container shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-5xl" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+</div>
+<!-- AI Sparkle Indicators -->
+<div class="absolute -top-2 -right-2 bg-white p-sm rounded-xl shadow-md border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="absolute bottom-4 -left-6 bg-white p-sm rounded-xl shadow-md border border-outline-variant/20">
+<span class="material-symbols-outlined text-tertiary text-xl" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Section -->
+<div class="space-y-md px-md">
+<h2 class="font-h1 text-h1 text-on-background tracking-tight">Discover Your Potential</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto">
+                    Let AI analyze your skills and find the perfect career fit. Your roadmap to professional excellence starts here.
+                </p>
+</div>
+<!-- Action Section -->
+<div class="w-full max-w-xs space-y-xl pt-md">
+<!-- Primary Action -->
+<button class="w-full py-md px-xl bg-gradient-to-r from-violet-600 to-blue-500 text-on-primary font-h2 text-body-lg rounded-xl shadow-[0_10px_30px_rgba(124,58,237,0.2)] hover:brightness-110 active:scale-95 transition-all duration-200">
+                    Next
+                </button>
+<!-- Progress Dots -->
+<div class="flex items-center justify-center gap-sm">
+<div class="h-1.5 w-8 rounded-full bg-primary shadow-sm"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-outline-variant"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+</div>
+<!-- Background Image/Texture Decoration -->
+<div class="fixed bottom-0 left-0 w-full h-1/4 pointer-events-none opacity-40">
+<img alt="Decorative background" class="w-full h-full object-cover" data-alt="abstract wavy glassmorphic liquid background with soft purple and blue gradients and grain texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChtdYmXqGyDUWGxrwaUc8EflAt43wuNCmob8DJ1YnJNlQf6_gGK0xQFJApXmVcQQd06wQEBrZG_o07Sq3AgIJenEOr9tfOYAiIGxzuM08JtvHKEOPUyumjGHBpC7Qh5dLoT_mWW3ZtePj0R9oeePQVipwpJ08NCgeCj020uiF3PR_Uj2OFlQRMSo1c9uP3GcJXNW25y686jCoPnVPev030JpLNmfnxRwsC3UI2ITb0iZWCKJaGntpCMYywx0a30SCLp4V9-AbXV3y5"/>
+</div>
+<!-- Floating Badge for Premium Feel -->
+<div class="fixed top-xl right-xl hidden md:flex items-center gap-sm px-md py-xs bg-white/80 border border-outline-variant/30 rounded-full backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps text-primary">AI-POWERED INSIGHTS</span>
+</div>
+</main>
+</body></html>
