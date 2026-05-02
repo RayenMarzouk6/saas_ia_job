@@ -1,70 +1,103 @@
-# Getting Started with Create React App
+# 🚀 UX/UI for Cloud Workshop – Instructor Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project was developed and presented as part of the **UX/UI for Cloud Workshop** organized at **EPI** in collaboration with **Youx Academy**.
 
-## Available Scripts
+👨‍🏫 *I led this workshop as an instructor, guiding participants through the full process of designing and building a SaaS application using modern tools and cloud technologies.*
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Workshop Objective
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The goal of this workshop was to help participants:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Understand **UX/UI design for SaaS applications**
+- Transform designs into real applications using **AI tools**
+- Explore **modern cloud deployment strategies on AWS**
 
-### `npm test`
+👉 Full journey covered:  
+**Idea → UX/UI Design → AI Development → Cloud Deployment**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🎨 Design Phase (Figma)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Created a complete SaaS UI/UX prototype using **Figma**
+- Focus areas:
+  - User-centered design
+  - Clean and scalable interfaces
+  - Real-world SaaS use cases
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🤖 AI-Powered Development
 
-### `npm run eject`
+- Converted UI design into working code using:
+  - **MCP Protocol**
+  - **AI coding agents**
+- Achieved **pixel-perfect implementation**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚛️ Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- **Frontend:** React.js  
+- **Design:** Figma  
+- **AI Tools:** MCP + AI Agents  
+- **Cloud:** AWS  
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ☁️ Deployment Strategies (AWS)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Participants explored and tested 3 deployment approaches:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. AWS Amplify
+- Quick frontend deployment  
+- Integrated CI/CD  
 
-### Code Splitting
+### 2. AWS S3 (Static Hosting)
+- Scalable and cost-effective hosting  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 3. AWS EC2
+- Full control over infrastructure  
+- Custom deployment environment  
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🏆 Workshop Certificate
 
-### Making a Progressive Web App
+This certificate represents my role as an **instructor** for this workshop:
+<img width="1242" height="1755" alt="Scan_page-0001" src="https://github.com/user-attachments/assets/690250d0-868a-4606-9678-3da68b9bed18" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📚 Key Outcomes
 
-### Deployment
+Through this workshop, participants were able to:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Design a SaaS application from scratch  
+- Use AI to accelerate frontend development  
+- Understand multiple AWS deployment strategies  
+- Bridge the gap between **design and production**
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 👨‍💻 Instructor
+
+**Rayen Marzouk**
+
+- Software Developer  
+- Freelance UX/UI Designer  
+- Master’s Student in Cloud Computing & DevOps  
+- GDG Monastir Organizer  
+- Founder of Youx Academy  
+
+---
+
+## 🔥 Highlights
+
+- 👨‍🏫 Led a hands-on workshop on UX/UI + Cloud + AI  
+- 🤖 Integrated AI into real development workflow  
+- ☁️ Deployed using 3 AWS services (Amplify, S3, EC2)  
+- 🎯 Focused on real SaaS product design  
